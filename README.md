@@ -66,12 +66,11 @@ The dashboard helps monitor sales trends, profitability, customer behavior, and 
 - Dashboard Screenshot
 - Documentation
 
----
 
 ## Author
 
 Vishwajit Kamble
 
-LinkedIn: https://www.linkedin.com/in/vishwajit0029/
+LinkedIn: **https://www.linkedin.com/in/vishwajit0029/**
 
 GitHub: https://github.com/vishwajitkamble0029
